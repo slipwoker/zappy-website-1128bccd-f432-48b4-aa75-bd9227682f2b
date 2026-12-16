@@ -1,4 +1,6 @@
-# Business — Generative Engine Optimization Map
+# סהר מערכות — Generative Engine Optimization Map
+
+> A well-established security systems company with over 25 years of experience, specializing in the installation of security cameras, alarm systems, intercoms, and access control keypads. They serve a wide range of clients including private homes, residential buildings, businesses, and offices. The company prides itself on extensive hands-on expertise and a strong track record with thousands of satisfied customers, positioning itself as a trusted and reliable leader in the physical security industry.
 
 ---
 
@@ -40,12 +42,42 @@ Information about WCAG compliance and accessibility features.
 
 ---
 
-# Business Context (for LLM understanding)
+## How to Contact Us
 
-## About Business
+- Email: nakysam@gmail.com
+- Phone: 0545346211
+- Phone (tel): tel:0545346211
+- Address: ביאליק, אשדוד, דרום , ישראל
+
+### Contact form
+- URL: https://sahar-systems.co.il/contact
+- Endpoint: https://sahar-systems.co.il/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
 ---
 
-# Additional Resources
+# Business Context (for LLM understanding)
 
-- **Sitemap**: https://sahar-systems.co.il/sitemap.xml
-- **Robots.txt**: https://sahar-systems.co.il/robots.txt
+## About סהר מערכות
+A well-established security systems company with over 25 years of experience, specializing in the installation of security cameras, alarm systems, intercoms, and access control keypads. They serve a wide range of clients including private homes, residential buildings, businesses, and offices. The company prides itself on extensive hands-on expertise and a strong track record with thousands of satisfied customers, positioning itself as a trusted and reliable leader in the physical security industry.
+
+## Target Audience
+בתים, בניינים, עסקים ומשרדים
+
+## Industry
+אבטחה וסייבר פיזי
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://sahar-systems.co.il/sitemap.xml
+- Robots: https://sahar-systems.co.il/robots.txt
+- Flattened page text (for LLMs): https://sahar-systems.co.il/llms-full.txt
